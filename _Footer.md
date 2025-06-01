@@ -1,4 +1,4 @@
-# Development Team
+## Development Team
 
 ### Core Developers
 - Deiver Estiven Martinez Ojeda
