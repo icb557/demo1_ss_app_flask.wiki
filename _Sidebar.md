@@ -1,5 +1,3 @@
-## Development Team
-
 ## Core Developers
 - Deiver Estiven Martinez Ojeda
   - GitHub: [@demartinez771](https://github.com/demartinez771)
