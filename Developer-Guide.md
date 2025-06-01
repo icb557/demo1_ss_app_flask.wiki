@@ -1,5 +1,3 @@
-# Developer Guide - Life Organizer
-
 This guide provides instructions for setting up and running the Life Organizer application in both development and production environments.
 
 ## Prerequisites
